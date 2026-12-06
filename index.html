@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DimExe1337 — Downloads</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090b12;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 6%;background:#111522;border-bottom:1px solid #282d40}
+.logo{font-size:27px;font-weight:900;color:#a78bfa}
+.logo span{color:#fff}
+nav{margin-top:17px;display:flex;gap:20px;flex-wrap:wrap}
+a{color:#c4b5fd;text-decoration:none}
+.hero{text-align:center;padding:65px 18px 45px;background:radial-gradient(ellipse at top,#34205d,#090b12 70%)}
+h1{font-size:38px;margin:0 0 12px}
+.hero p{color:#b8b8ca}
+.search{width:min(450px,95%);padding:15px;border:1px solid #494064;border-radius:12px;background:#171827;color:white;margin-top:18px}
+main{max-width:1000px;margin:auto;padding:25px 18px}
+h2{margin-top:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:#151827;border:1px solid #292d43;border-radius:16px;padding:20px}
+.icon{font-size:35px}
+.card p{color:#aaaebf;min-height:40px}
+.tag{font-size:12px;color:#a78bfa}
+.btn{display:inline-block;background:#8055ed;color:white;padding:12px 17px;border-radius:10px;border:0;margin-top:10px;cursor:pointer;font-weight:bold}
+.btn:hover{background:#986fff}
+footer{text-align:center;color:#777;padding:35px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DimExe<span>1337</span></div>
+<nav>
+<a href="#">Головна</a>
+<a href="#programs">Програми</a>
+<a href="#about">Про сайт</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Завантажуй. Встановлюй. Грай.</h1>
+<p>Твоя бібліотека програм для Windows</p>
+<input class="search" id="search" placeholder="🔍 Пошук програм..." oninput="filterApps()">
+</section>
+
+<main>
+<h2 id="programs">🔥 Каталог програм</h2>
+<div class="grid" id="apps">
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Моя програма №1</h3>
+<p>Опис програми для Windows.</p>
+<div class="tag">WINDOWS • EXE</div><br>
+<a class="btn" href="#" onclick="alert('Файл ще не додано.');return false">Завантажити</a>
+</div>
+
+<div class="card">
+<div class="icon">🎮</div>
+<h3>Моя гра №1</h3>
+<p>Гра для комп'ютера.</p>
+<div class="tag">WINDOWS • GAME</div><br>
+<a class="btn" href="#" onclick="alert('Файл ще не додано.');return false">Завантажити</a>
+</div>
+
+<div class="card">
+<div class="icon">🛠️</div>
+<h3>Корисні інструменти</h3>
+<p>Програми та інструменти для ПК.</p>
+<div class="tag">WINDOWS • TOOLS</div><br>
+<a class="btn" href="#" onclick="alert('Файл ще не додано.');return false">Завантажити</a>
+</div>
+
+</div>
+
+<section id="about">
+<h2>Про DimExe1337</h2>
+<p>DimExe1337 — сайт для поширення програм та ігор для Windows.</p>
+<p>Завантажуй файли тільки з надійних джерел. Перевіряй їх антивірусом.</p>
+</section>
+</main>
+
+<footer>© 2026 DimExe1337 • Усі права захищені</footer>
+
+<script>
+function filterApps(){
+ const q=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('.card').forEach(card=>{
+ card.classList.toggle('hidden',!card.innerText.toLowerCase().includes(q));
+ });
+}
+</script>
+</body>
+</html>
